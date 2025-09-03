@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+<div class="container-fluid">
+    <div class="container">
+        <div class="row">
+            <div class="col-10 d-flex justify-content-end">
+                <h1>Do You Wanna GO Out with Me?</h1>
+            </div>
+            <div class="col-2 d-flex justify-content-start">   
+                <button id="sharebtn">tap to ask out your crush!</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="image d-flex justify-content-center mt-4">
+    <img src="photo.webp" alt="">
+</div>
+<button id="yesbtn">Yes</button>
+<button id="nobtn">No</button>
+<div class="shareForm">
+    <div id="closeBtn" onclick="closeshareForm()">*</div>
+    <h2 style="color: #d457bf;">Send it to your crush!</h2>
+    <form id="shareFormcontent">
+        <input type="text" id="name" name="name" placeholder="Enter their name" required>
+        <button type="button" id="generateLinkBtn">Generate link</button>
+        <a id="generatedLinkBtn" target="_blank" href="#"></a>
+    </form>
+</div>
+<div id="creditSection">
+    <p>"Created with <i class="fa-regular fa-heart"></i>by"</p>
+    <a href="https://github.com/Janathecodegirl" target="_blank" style="color: rgb(0,0,0);">Janathecodegirl</a>
+    ".&nbsp;&nbsp;&nbsp;spcial thanks to"
+    <a href="https://github.com/elifgazioglu/doyouwannagooutwithme"></a>
+</div>
+
+
+<script>
+// Show share form
+document.getElementById("sharebtn").addEventListener("click", function() {
+  document.querySelector(".shareForm").style.display = "block";
+});
+
+// Close share form
+function closeshareForm() {
+  document.querySelector(".shareForm").style.display = "none";
+}
+
+// Generate link
+document.getElementById("generateLinkBtn").addEventListener("click", function() {
+  const name = document.getElementById("name").value;
+  const link = "https://example.com/crush?name=" + encodeURIComponent(name);
+  const a = document.getElementById("generatedLinkBtn");
+  a.textContent = "Click here to share";
+  a.href = link;
+});
+
+// No button moves randomly
+document.getElementById("nobtn").addEventListener("mouseover", function() {
+  const btn = document.getElementById("nobtn");
+  const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+  const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+  btn.style.position = "absolute";
+  btn.style.left = `${x}px`;
+  btn.style.top = `${y}px`;
+});
+
+// Yes button action
+document.getElementById("yesbtn").addEventListener("click", function() {
+  alert("Yay! You said YES ❤️");
+});
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+</body>    
+</body>
+</html>

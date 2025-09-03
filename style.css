@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    color: white;
+    background-color: #f2bcde;
+    font-size: 16px;
+}
+h1{
+    font-size: 36px;
+    margin: 24px 0px 4px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(59,8,50,0.9);
+    position: absolute;
+    top: 0;
+    margin-bottom: 4px;
+}
+#sharebtn{
+    background-color: #f2bcde;
+    margin: 15px 15px 0px 0px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-family: arial;
+    text-wrap: nowrap;
+    cursor: pointer;
+    margin-top: 15px;
+    margin-right: 15px;
+    text-shadow: 2px 2px 4px rgba(59, 8, 50, 0.7);
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 0;
+}
+img{
+    align-items: center;
+}
+#yesbtn{
+    background-color: #db8abd;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(99,25,86,0.7);
+    position: absolute;
+    font-size:18px ;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    left: 35%;
+    top: 83%;
+}
+#nobtn{
+    background-color: #db8abd;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(99, 25, 86, 0.7);
+    transition: all 0.3s ease-in-out;
+    position: absolute;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    left: 156px;
+    top: 469px;
+}
+
+
+.header_text {
+    font-family: 'Nunito';
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.btn {
+    background-color: #FFB6C1;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    transition: background-color 0.3s ease;
+}
+
+.gif_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header_text {
+    font-family: 'Nunito';
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.gif_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.shareForm {
+  display: none; /* hidden by default */
+  background: white;
+  padding: 20px;
+  border: 2px solid #d457bf;
+  border-radius: 10px;
+  color: black;
+  position: fixed; /* stays in the same place even when scrolling */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* centers perfectly */
+  z-index: 9999; /* ensures it shows on top */
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
